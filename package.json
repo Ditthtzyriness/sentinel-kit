@@ -1,0 +1,29 @@
+{
+  "name": "sentinel-kit",
+  "version": "3.0.0",
+  "description": "Hardened Node.js project integrity verification and safe output redaction",
+  "main": "bridge.js",
+  "exports": {
+    ".": {
+      "require": "./bridge.js",
+      "default": "./bridge.js"
+    }
+  },
+  "type": "commonjs",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node test/run.js"
+  },
+  "license": "MIT",
+  "author": "Ditthtzyrine",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Ditthtzyriness/sentinel-kit.git"
+  },
+  "homepage": "https://github.com/Ditthtzyriness/sentinel-kit#readme",
+  "bugs": {
+    "url": "https://github.com/Ditthtzyriness/sentinel-kit/issues"
+  }
+}
