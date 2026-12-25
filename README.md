@@ -20,6 +20,7 @@ Sentinel-Kit cocok untuk memeriksa apakah source code yang dilindungi berubah, d
 - [Troubleshooting](#troubleshooting)
 - [Testing](#testing)
 - [Catatan Keamanan](#catatan-keamanan)
+- [Butuh Bantuan? Tanya ChatGPT](#-butuh-bantuan-tanya-chatgpt)
 
 ## Branding Console
 
@@ -375,24 +376,20 @@ Sentinel-Kit membantu mendeteksi perubahan file, tetapi bukan jaminan bahwa sour
 
 Untuk model distribusi dengan batas kepercayaan lebih kuat, pertimbangkan tanda tangan asimetris: private signing key disimpan di CI/release pipeline dan hanya public key verifikasi yang didistribusikan bersama aplikasi.
 
-🤖 Butuh Bantuan? Tanya ChatGPT!
+## 🤖 Butuh Bantuan? Tanya ChatGPT!
 
-Kesulitan memasang atau menggunakan Sentinel-Kit?
+Kesulitan memasang atau menggunakan Sentinel-Kit? Klik tombol di bawah untuk meminta panduan langsung dari ChatGPT.
 
-Dapatkan panduan langsung dari ChatGPT secara bertahap, mulai dari instalasi hingga deployment di panel Pterodactyl.
+[![Tanya ChatGPT](https://img.shields.io/badge/TANYA%20CHATGPT-Dapatkan%20Bantuan-10A37F?style=for-the-badge&logo=openai&logoColor=white)](https://chatgpt.com/?q=Bertindaklah%20sebagai%20asisten%20teknis%20Sentinel-Kit.%20Repository%20resmi%3A%20https%3A%2F%2Fgithub.com%2FDitthtzyriness%2Fsentinel-kit.%20Bimbing%20saya%20menggunakan%20bahasa%20Indonesia%20yang%20mudah%20dipahami.%20Pelajari%20README%20dan%20source%20code%20repository%20resmi%20sebelum%20memberi%20instruksi.%20Jelaskan%20langkah%20demi%20langkah%20cara%20memasang%20Sentinel-Kit%2C%20menyiapkan%20SENTINEL_SECRET%2C%20membuat%20dan%20memverifikasi%20manifest%20.integ%2C%20menggunakan%20Protector%20dan%20Watchdog%2C%20serta%20memasangnya%20di%20panel%20Pterodactyl.%20Sesuaikan%20panduan%20dengan%20lingkungan%20saya%20dan%20jangan%20mengarang%20API%20atau%20opsi.%20Mulailah%20dengan%20menanyakan%20perangkat%20atau%20hosting%20yang%20saya%20gunakan.)
 
-""Tanya ChatGPT" (https://img.shields.io/badge/Tanya%20ChatGPT-Bantuan%20Sentinel--Kit-10A37F?style=for-the-badge&logo=openai&logoColor=white)" (https://chatgpt.com/?q=Bantu%20saya%20memasang%20dan%20menggunakan%20Sentinel-Kit.%20Gunakan%20repository%20resmi%20https%3A%2F%2Fgithub.com%2FDitthtzyriness%2Fsentinel-kit.%20Pelajari%20dokumentasi%20dan%20source%20code%20aslinya.%20Bimbing%20saya%20langkah%20demi%20langkah%20mulai%20dari%20instalasi%2C%20konfigurasi%2C%20pembuatan%20manifest%20.integ%2C%20penggunaan%20Protector%2C%20hingga%20deployment%20di%20panel%20Pterodactyl.%20Gunakan%20bahasa%20Indonesia%20yang%20mudah%20dipahami.%20Jangan%20mengarang%20API%20atau%20opsi%20yang%20tidak%20ada.%20Mulailah%20dengan%20menanyakan%20lingkungan%20yang%20saya%20gunakan.)
-
-Cara menggunakan:
-
-1. Klik tombol di atas.
-2. ChatGPT akan terbuka dengan prompt bantuan Sentinel-Kit.
-3. Tekan tombol Kirim (Send).
-4. Ikuti panduan yang diberikan sampai berhasil.
+1. Klik tombol **Tanya ChatGPT**.
+2. ChatGPT akan terbuka dengan prompt bantuan Sentinel-Kit yang sudah disiapkan.
+3. Tekan **Kirim (Send)** untuk memulai.
+4. Ikuti panduan langkah demi langkah.
 
 Tidak perlu menyalin prompt secara manual!
 
 ## Author
 
 **Ditthtzy**  
-GitHub: <https://github.com/sergei-ditthtzynsky>
+GitHub: <https://github.com/Ditthtzyriness>
